@@ -1,0 +1,18 @@
+{
+  "name": "berlin-rental-watcher",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Watcher mit Ergebnisliste, 30s Polling und E-Mail-Benachrichtigung. Provider: Vonovia, Gewobag, DEGEWO, Deutsche Wohnen, Stadt und Land, Berlinovo (Selektoren initial generisch).",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2",
+    "nodemailer": "^6.9.13",
+    "cors": "^2.8.5"
+  }
+}
